@@ -1,0 +1,7 @@
+{
+  "name": "Copy of AiCalorie",
+  "description": "Smart calorie tracker powered by Gemini 2.5. Photographs food to automatically calculate calories and macros based on user goals.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
